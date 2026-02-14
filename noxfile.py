@@ -30,9 +30,9 @@ def test(session: nox.Session) -> None:
 def test_cli(session: nox.Session) -> None:
     """Run the tests."""
     session.install(".[units]")
-    session.conda_install("pymt_topography", channel=["nodefaults", "conda-forge"])
+    session.conda_install("pymt_permamodel", channel=["nodefaults", "conda-forge"])
 
-    session.run("bmi-test", "pymt_topography:Topography")
+    session.run("bmi-test", "pymt_permamodel:KuEnhanced")
 
 
 @nox.session
