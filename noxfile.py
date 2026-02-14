@@ -14,6 +14,7 @@ PYTHON_VERSION = "3.12"
 @nox.session
 def test(session: nox.Session) -> None:
     """Run the tests."""
+    session.install("setuptools")
     session.install(".[units,testing]")
 
     args = ["--cov", PROJECT, "-vvv"] + session.posargs
